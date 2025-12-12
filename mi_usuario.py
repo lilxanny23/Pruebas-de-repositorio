@@ -14,3 +14,7 @@ def iniciar_sesion(self):
 
 def cerrar_sesion(self):
     print('Cerrando sesión')
+
+
+usuario_hugo = Usuario('Hugo', hugo@correo.com, 'Hugo80')
+
