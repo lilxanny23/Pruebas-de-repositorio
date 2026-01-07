@@ -8,3 +8,8 @@ class Carrito:
         print(self.productos)
 
 carrito_usuario = Carrito([ ])
+
+while True:
+    carrito_usuario.visualizar_carrito()
+    input('Presione ENTER para salir')
+    break
