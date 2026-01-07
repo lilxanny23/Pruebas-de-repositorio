@@ -11,5 +11,9 @@ carrito_usuario = Carrito([ ])
 
 while True:
     carrito_usuario.visualizar_carrito()
+<<<<<<< HEAD
     input('Presione ENTER para salir')
+=======
+    input('Press enter to continue...')
+>>>>>>> pruebas
     break
